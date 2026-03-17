@@ -1,0 +1,21 @@
+# Logfile created on 2026-03-16 20:01:15 +0000 by logger.rb/v1.7.0
+{"severity":"DEBUG","time":"2026-03-16T20:01:15.962Z","correlation_id":null,"event":"setup","model":"ActiveRecord::Base","start_service_discovery":false}
+{"severity":"DEBUG","time":"2026-03-16T20:01:15.963Z","correlation_id":null,"event":"setup","model":"ActiveRecord::Base","start_service_discovery":true}
+{"severity":"DEBUG","time":"2026-03-16T20:01:15.964Z","correlation_id":null,"event":"setup","model":"Ci::ApplicationRecord","start_service_discovery":false}
+{"severity":"DEBUG","time":"2026-03-16T20:01:15.964Z","correlation_id":null,"event":"setup","model":"Ci::ApplicationRecord","start_service_discovery":true}
+{"severity":"DEBUG","time":"2026-03-16T20:01:54.558Z","correlation_id":null,"event":"setup","model":"ActiveRecord::Base","start_service_discovery":false}
+{"severity":"DEBUG","time":"2026-03-16T20:01:54.560Z","correlation_id":null,"event":"setup","model":"ActiveRecord::Base","start_service_discovery":true}
+{"severity":"DEBUG","time":"2026-03-16T20:01:54.560Z","correlation_id":null,"event":"setup","model":"Ci::ApplicationRecord","start_service_discovery":false}
+{"severity":"DEBUG","time":"2026-03-16T20:01:54.561Z","correlation_id":null,"event":"setup","model":"Ci::ApplicationRecord","start_service_discovery":true}
+{"severity":"DEBUG","time":"2026-03-16T20:02:10.536Z","correlation_id":null,"event":"setup","model":"ActiveRecord::Base","start_service_discovery":false}
+{"severity":"DEBUG","time":"2026-03-16T20:02:10.538Z","correlation_id":null,"event":"setup","model":"ActiveRecord::Base","start_service_discovery":true}
+{"severity":"DEBUG","time":"2026-03-16T20:02:10.538Z","correlation_id":null,"event":"setup","model":"Ci::ApplicationRecord","start_service_discovery":false}
+{"severity":"DEBUG","time":"2026-03-16T20:02:10.539Z","correlation_id":null,"event":"setup","model":"Ci::ApplicationRecord","start_service_discovery":true}
+{"severity":"DEBUG","time":"2026-03-16T20:02:17.975Z","correlation_id":null,"event":"setup","model":"ActiveRecord::Base","start_service_discovery":false}
+{"severity":"DEBUG","time":"2026-03-16T20:02:17.976Z","correlation_id":null,"event":"setup","model":"ActiveRecord::Base","start_service_discovery":true}
+{"severity":"DEBUG","time":"2026-03-16T20:02:17.977Z","correlation_id":null,"event":"setup","model":"Ci::ApplicationRecord","start_service_discovery":false}
+{"severity":"DEBUG","time":"2026-03-16T20:02:17.977Z","correlation_id":null,"event":"setup","model":"Ci::ApplicationRecord","start_service_discovery":true}
+{"severity":"DEBUG","time":"2026-03-16T20:03:06.254Z","correlation_id":null,"event":"setup","model":"ActiveRecord::Base","start_service_discovery":false}
+{"severity":"DEBUG","time":"2026-03-16T20:03:06.255Z","correlation_id":null,"event":"setup","model":"ActiveRecord::Base","start_service_discovery":true}
+{"severity":"DEBUG","time":"2026-03-16T20:03:06.257Z","correlation_id":null,"event":"setup","model":"Ci::ApplicationRecord","start_service_discovery":false}
+{"severity":"DEBUG","time":"2026-03-16T20:03:06.257Z","correlation_id":null,"event":"setup","model":"Ci::ApplicationRecord","start_service_discovery":true}

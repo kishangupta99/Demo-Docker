@@ -1,0 +1,6 @@
+# Logfile created on 2026-03-16 20:01:16 +0000 by logger.rb/v1.7.0
+{"severity":"INFO","time":"2026-03-16T20:01:16.005Z","gitlab_throttle_user_allowlist":[]}
+{"severity":"INFO","time":"2026-03-16T20:01:54.760Z","gitlab_throttle_user_allowlist":[]}
+{"severity":"INFO","time":"2026-03-16T20:02:10.738Z","gitlab_throttle_user_allowlist":[]}
+{"severity":"INFO","time":"2026-03-16T20:02:18.197Z","gitlab_throttle_user_allowlist":[]}
+{"severity":"INFO","time":"2026-03-16T20:03:06.603Z","gitlab_throttle_user_allowlist":[]}

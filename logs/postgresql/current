@@ -1,0 +1,1148 @@
+2026-03-16_20:00:59.14173 LOG:  starting PostgreSQL 16.11 on aarch64-unknown-linux-gnu, compiled by gcc (Ubuntu 13.3.0-6ubuntu2~24.04) 13.3.0, 64-bit
+2026-03-16_20:00:59.14251 LOG:  listening on Unix socket "/var/opt/gitlab/postgresql/.s.PGSQL.5432"
+2026-03-16_20:00:59.14695 LOG:  database system was shut down at 2026-03-16 20:00:57 GMT
+2026-03-16_20:00:59.15085 LOG:  database system is ready to accept connections
+2026-03-16_20:01:01.39101 LOG:  no match in usermap "gitlab" for user "gitlab" authenticated as "root"
+2026-03-16_20:01:01.39112 FATAL:  Peer authentication failed for user "gitlab"
+2026-03-16_20:01:01.39119 DETAIL:  Connection matched file "/var/opt/gitlab/postgresql/data/pg_hba.conf" line 70: "local   all         all                               peer map=gitlab"
+2026-03-16_20:01:01.42279 LOG:  no match in usermap "gitlab" for user "gitlab" authenticated as "root"
+2026-03-16_20:01:01.42340 FATAL:  Peer authentication failed for user "gitlab"
+2026-03-16_20:01:01.42344 DETAIL:  Connection matched file "/var/opt/gitlab/postgresql/data/pg_hba.conf" line 70: "local   all         all                               peer map=gitlab"
+2026-03-16_20:01:01.44718 LOG:  no match in usermap "gitlab" for user "gitlab" authenticated as "root"
+2026-03-16_20:01:01.44734 FATAL:  Peer authentication failed for user "gitlab"
+2026-03-16_20:01:01.44778 DETAIL:  Connection matched file "/var/opt/gitlab/postgresql/data/pg_hba.conf" line 70: "local   all         all                               peer map=gitlab"
+2026-03-16_20:01:01.74603 LOG:  no match in usermap "gitlab" for user "gitlab" authenticated as "root"
+2026-03-16_20:01:01.74644 FATAL:  Peer authentication failed for user "gitlab"
+2026-03-16_20:01:01.74684 DETAIL:  Connection matched file "/var/opt/gitlab/postgresql/data/pg_hba.conf" line 70: "local   all         all                               peer map=gitlab"
+2026-03-16_20:01:01.80663 LOG:  no match in usermap "gitlab" for user "gitlab" authenticated as "root"
+2026-03-16_20:01:01.80741 FATAL:  Peer authentication failed for user "gitlab"
+2026-03-16_20:01:01.80753 DETAIL:  Connection matched file "/var/opt/gitlab/postgresql/data/pg_hba.conf" line 70: "local   all         all                               peer map=gitlab"
+2026-03-16_20:01:01.86185 LOG:  no match in usermap "gitlab" for user "gitlab" authenticated as "root"
+2026-03-16_20:01:01.86257 FATAL:  Peer authentication failed for user "gitlab"
+2026-03-16_20:01:01.86264 DETAIL:  Connection matched file "/var/opt/gitlab/postgresql/data/pg_hba.conf" line 70: "local   all         all                               peer map=gitlab"
+2026-03-16_20:01:02.01290 LOG:  no match in usermap "gitlab" for user "gitlab" authenticated as "root"
+2026-03-16_20:01:02.01362 FATAL:  Peer authentication failed for user "gitlab"
+2026-03-16_20:01:02.01368 DETAIL:  Connection matched file "/var/opt/gitlab/postgresql/data/pg_hba.conf" line 70: "local   all         all                               peer map=gitlab"
+2026-03-16_20:01:16.00112 ERROR:  relation "feature_gates" does not exist at character 523
+2026-03-16_20:01:16.00194 STATEMENT:  SELECT a.attname, format_type(a.atttypid, a.atttypmod),
+2026-03-16_20:01:16.00199 	       pg_get_expr(d.adbin, d.adrelid), a.attnotnull, a.atttypid, a.atttypmod,
+2026-03-16_20:01:16.00204 	       c.collname, col_description(a.attrelid, a.attnum) AS comment,
+2026-03-16_20:01:16.00207 	       attidentity AS identity,
+2026-03-16_20:01:16.00209 	       attgenerated as attgenerated
+2026-03-16_20:01:16.00213 	  FROM pg_attribute a
+2026-03-16_20:01:16.00215 	  LEFT JOIN pg_attrdef d ON a.attrelid = d.adrelid AND a.attnum = d.adnum
+2026-03-16_20:01:16.00218 	  LEFT JOIN pg_type t ON a.atttypid = t.oid
+2026-03-16_20:01:16.00221 	  LEFT JOIN pg_collation c ON a.attcollation = c.oid AND a.attcollation <> t.typcollation
+2026-03-16_20:01:16.00224 	 WHERE a.attrelid = '"feature_gates"'::regclass
+2026-03-16_20:01:16.00226 	   AND a.attnum > 0 AND NOT a.attisdropped
+2026-03-16_20:01:16.00230 	 ORDER BY a.attnum
+2026-03-16_20:01:16.00233 	
+2026-03-16_20:01:32.86723 LOG:  duration: 3077.523 ms  statement: COMMIT
+2026-03-16_20:01:38.07612 ERROR:  relation "table_without_models" does not exist
+2026-03-16_20:01:38.07671 STATEMENT:  SELECT pg_get_serial_sequence('table_without_models', 'id')
+2026-03-16_20:02:57.46343 LOG:  duration: 1013.502 ms  execute <unnamed>: SELECT pg_database_size($1)
+2026-03-16_20:02:57.46904 DETAIL:  parameters: $1 = 'gitlabhq_production'
+2026-03-16_20:02:59.45936 LOG:  duration: 3088.976 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:02:59.45946 	       relname as relname,
+2026-03-16_20:02:59.45951 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:02:59.45971 	  FROM pg_class
+2026-03-16_20:02:59.45979 	 WHERE relkind = 'r';
+2026-03-16_20:02:59.45984 	
+2026-03-16_20:03:14.41563 LOG:  duration: 3078.006 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:03:14.41583 	       relname as relname,
+2026-03-16_20:03:14.41587 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:03:14.41591 	  FROM pg_class
+2026-03-16_20:03:14.41595 	 WHERE relkind = 'r';
+2026-03-16_20:03:14.41599 	
+2026-03-16_20:03:28.49884 LOG:  duration: 2157.021 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:03:28.49894 	       relname as relname,
+2026-03-16_20:03:28.49902 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:03:28.49907 	  FROM pg_class
+2026-03-16_20:03:28.49912 	 WHERE relkind = 'r';
+2026-03-16_20:03:28.49916 	
+2026-03-16_20:03:43.31446 LOG:  duration: 1983.655 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:03:43.31543 	       relname as relname,
+2026-03-16_20:03:43.31550 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:03:43.31556 	  FROM pg_class
+2026-03-16_20:03:43.31563 	 WHERE relkind = 'r';
+2026-03-16_20:03:43.31568 	
+2026-03-16_20:03:58.42047 LOG:  duration: 2092.789 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:03:58.42166 	       relname as relname,
+2026-03-16_20:03:58.42172 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:03:58.42182 	  FROM pg_class
+2026-03-16_20:03:58.42186 	 WHERE relkind = 'r';
+2026-03-16_20:03:58.42197 	
+2026-03-16_20:04:13.43774 LOG:  duration: 2088.905 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:04:13.43829 	       relname as relname,
+2026-03-16_20:04:13.43877 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:04:13.44077 	  FROM pg_class
+2026-03-16_20:04:13.44133 	 WHERE relkind = 'r';
+2026-03-16_20:04:13.44151 	
+2026-03-16_20:04:28.42407 LOG:  duration: 2076.661 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:04:28.42417 	       relname as relname,
+2026-03-16_20:04:28.42423 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:04:28.42429 	  FROM pg_class
+2026-03-16_20:04:28.42435 	 WHERE relkind = 'r';
+2026-03-16_20:04:28.42439 	
+2026-03-16_20:04:43.53198 LOG:  duration: 2174.719 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:04:43.53206 	       relname as relname,
+2026-03-16_20:04:43.53211 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:04:43.53215 	  FROM pg_class
+2026-03-16_20:04:43.53219 	 WHERE relkind = 'r';
+2026-03-16_20:04:43.53223 	
+2026-03-16_20:04:58.33995 LOG:  duration: 1999.745 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:04:58.34002 	       relname as relname,
+2026-03-16_20:04:58.34009 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:04:58.34013 	  FROM pg_class
+2026-03-16_20:04:58.34018 	 WHERE relkind = 'r';
+2026-03-16_20:04:58.34022 	
+2026-03-16_20:05:13.33670 LOG:  duration: 2007.233 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:05:13.33678 	       relname as relname,
+2026-03-16_20:05:13.33684 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:05:13.33688 	  FROM pg_class
+2026-03-16_20:05:13.33693 	 WHERE relkind = 'r';
+2026-03-16_20:05:13.33698 	
+2026-03-16_20:05:28.38458 LOG:  duration: 2051.971 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:05:28.38468 	       relname as relname,
+2026-03-16_20:05:28.38482 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:05:28.38486 	  FROM pg_class
+2026-03-16_20:05:28.38490 	 WHERE relkind = 'r';
+2026-03-16_20:05:28.38495 	
+2026-03-16_20:05:43.38070 LOG:  duration: 2051.152 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:05:43.38080 	       relname as relname,
+2026-03-16_20:05:43.38086 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:05:43.38091 	  FROM pg_class
+2026-03-16_20:05:43.38096 	 WHERE relkind = 'r';
+2026-03-16_20:05:43.38100 	
+2026-03-16_20:05:58.33687 LOG:  duration: 2009.251 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:05:58.33697 	       relname as relname,
+2026-03-16_20:05:58.33702 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:05:58.33707 	  FROM pg_class
+2026-03-16_20:05:58.33712 	 WHERE relkind = 'r';
+2026-03-16_20:05:58.33716 	
+2026-03-16_20:06:13.39286 LOG:  duration: 2061.426 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:06:13.39295 	       relname as relname,
+2026-03-16_20:06:13.39300 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:06:13.39305 	  FROM pg_class
+2026-03-16_20:06:13.39309 	 WHERE relkind = 'r';
+2026-03-16_20:06:13.39314 	
+2026-03-16_20:06:28.39640 LOG:  duration: 2039.094 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:06:28.39647 	       relname as relname,
+2026-03-16_20:06:28.39650 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:06:28.39654 	  FROM pg_class
+2026-03-16_20:06:28.39657 	 WHERE relkind = 'r';
+2026-03-16_20:06:28.39661 	
+2026-03-16_20:06:43.28240 LOG:  duration: 1955.638 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:06:43.28249 	       relname as relname,
+2026-03-16_20:06:43.28253 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:06:43.28258 	  FROM pg_class
+2026-03-16_20:06:43.28263 	 WHERE relkind = 'r';
+2026-03-16_20:06:43.28267 	
+2026-03-16_20:06:58.40285 LOG:  duration: 2060.632 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:06:58.40293 	       relname as relname,
+2026-03-16_20:06:58.40297 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:06:58.40300 	  FROM pg_class
+2026-03-16_20:06:58.40304 	 WHERE relkind = 'r';
+2026-03-16_20:06:58.40307 	
+2026-03-16_20:07:13.34282 LOG:  duration: 2012.755 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:07:13.34291 	       relname as relname,
+2026-03-16_20:07:13.34298 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:07:13.34304 	  FROM pg_class
+2026-03-16_20:07:13.34309 	 WHERE relkind = 'r';
+2026-03-16_20:07:13.34316 	
+2026-03-16_20:07:28.34119 LOG:  duration: 2011.867 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:07:28.34128 	       relname as relname,
+2026-03-16_20:07:28.34133 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:07:28.34138 	  FROM pg_class
+2026-03-16_20:07:28.34144 	 WHERE relkind = 'r';
+2026-03-16_20:07:28.34149 	
+2026-03-16_20:07:43.42658 LOG:  duration: 2090.456 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:07:43.42667 	       relname as relname,
+2026-03-16_20:07:43.42672 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:07:43.42676 	  FROM pg_class
+2026-03-16_20:07:43.42679 	 WHERE relkind = 'r';
+2026-03-16_20:07:43.42683 	
+2026-03-16_20:07:58.80991 LOG:  duration: 2483.738 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:07:58.81000 	       relname as relname,
+2026-03-16_20:07:58.81005 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:07:58.81009 	  FROM pg_class
+2026-03-16_20:07:58.81014 	 WHERE relkind = 'r';
+2026-03-16_20:07:58.81019 	
+2026-03-16_20:08:13.51827 LOG:  duration: 2192.388 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:08:13.51836 	       relname as relname,
+2026-03-16_20:08:13.51840 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:08:13.51845 	  FROM pg_class
+2026-03-16_20:08:13.51850 	 WHERE relkind = 'r';
+2026-03-16_20:08:13.51861 	
+2026-03-16_20:08:28.43405 LOG:  duration: 2098.100 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:08:28.43416 	       relname as relname,
+2026-03-16_20:08:28.43421 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:08:28.43425 	  FROM pg_class
+2026-03-16_20:08:28.43430 	 WHERE relkind = 'r';
+2026-03-16_20:08:28.43436 	
+2026-03-16_20:08:43.41271 LOG:  duration: 2078.816 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:08:43.41280 	       relname as relname,
+2026-03-16_20:08:43.41289 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:08:43.41296 	  FROM pg_class
+2026-03-16_20:08:43.41300 	 WHERE relkind = 'r';
+2026-03-16_20:08:43.41303 	
+2026-03-16_20:08:58.35161 LOG:  duration: 2022.670 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:08:58.35170 	       relname as relname,
+2026-03-16_20:08:58.35175 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:08:58.35179 	  FROM pg_class
+2026-03-16_20:08:58.35182 	 WHERE relkind = 'r';
+2026-03-16_20:08:58.35186 	
+2026-03-16_20:09:13.46459 LOG:  duration: 2130.098 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:09:13.46468 	       relname as relname,
+2026-03-16_20:09:13.46473 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:09:13.46478 	  FROM pg_class
+2026-03-16_20:09:13.46483 	 WHERE relkind = 'r';
+2026-03-16_20:09:13.46488 	
+2026-03-16_20:09:28.35926 LOG:  duration: 2031.796 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:09:28.35936 	       relname as relname,
+2026-03-16_20:09:28.35941 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:09:28.35946 	  FROM pg_class
+2026-03-16_20:09:28.35950 	 WHERE relkind = 'r';
+2026-03-16_20:09:28.35954 	
+2026-03-16_20:09:43.40604 LOG:  duration: 2064.354 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:09:43.40613 	       relname as relname,
+2026-03-16_20:09:43.40618 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:09:43.40623 	  FROM pg_class
+2026-03-16_20:09:43.40628 	 WHERE relkind = 'r';
+2026-03-16_20:09:43.40632 	
+2026-03-16_20:09:58.35326 LOG:  duration: 2028.210 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:09:58.35338 	       relname as relname,
+2026-03-16_20:09:58.35346 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:09:58.35354 	  FROM pg_class
+2026-03-16_20:09:58.35362 	 WHERE relkind = 'r';
+2026-03-16_20:09:58.35370 	
+2026-03-16_20:10:13.45325 LOG:  duration: 2119.318 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:10:13.45332 	       relname as relname,
+2026-03-16_20:10:13.45337 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:10:13.45342 	  FROM pg_class
+2026-03-16_20:10:13.45347 	 WHERE relkind = 'r';
+2026-03-16_20:10:13.45352 	
+2026-03-16_20:10:28.42585 LOG:  duration: 2093.486 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:10:28.42595 	       relname as relname,
+2026-03-16_20:10:28.42601 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:10:28.42608 	  FROM pg_class
+2026-03-16_20:10:28.42614 	 WHERE relkind = 'r';
+2026-03-16_20:10:28.42619 	
+2026-03-16_20:10:43.51174 LOG:  duration: 2155.369 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:10:43.51184 	       relname as relname,
+2026-03-16_20:10:43.51190 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:10:43.51195 	  FROM pg_class
+2026-03-16_20:10:43.51200 	 WHERE relkind = 'r';
+2026-03-16_20:10:43.51206 	
+2026-03-16_20:10:58.39021 LOG:  duration: 2066.306 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:10:58.39028 	       relname as relname,
+2026-03-16_20:10:58.39033 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:10:58.39038 	  FROM pg_class
+2026-03-16_20:10:58.39050 	 WHERE relkind = 'r';
+2026-03-16_20:10:58.39056 	
+2026-03-16_20:11:13.44548 LOG:  duration: 2121.004 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:11:13.44559 	       relname as relname,
+2026-03-16_20:11:13.44641 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:11:13.44646 	  FROM pg_class
+2026-03-16_20:11:13.44653 	 WHERE relkind = 'r';
+2026-03-16_20:11:13.44660 	
+2026-03-16_20:11:28.45822 LOG:  duration: 2107.909 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:11:28.46037 	       relname as relname,
+2026-03-16_20:11:28.46045 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:11:28.46080 	  FROM pg_class
+2026-03-16_20:11:28.46085 	 WHERE relkind = 'r';
+2026-03-16_20:11:28.46090 	
+2026-03-16_20:11:43.50891 LOG:  duration: 2178.324 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:11:43.50899 	       relname as relname,
+2026-03-16_20:11:43.50905 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:11:43.50909 	  FROM pg_class
+2026-03-16_20:11:43.50913 	 WHERE relkind = 'r';
+2026-03-16_20:11:43.50916 	
+2026-03-16_20:11:58.37364 LOG:  duration: 2040.640 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:11:58.37374 	       relname as relname,
+2026-03-16_20:11:58.37379 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:11:58.37383 	  FROM pg_class
+2026-03-16_20:11:58.37388 	 WHERE relkind = 'r';
+2026-03-16_20:11:58.37391 	
+2026-03-16_20:12:13.48074 LOG:  duration: 2146.975 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:12:13.48082 	       relname as relname,
+2026-03-16_20:12:13.48087 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:12:13.48091 	  FROM pg_class
+2026-03-16_20:12:13.48098 	 WHERE relkind = 'r';
+2026-03-16_20:12:13.48102 	
+2026-03-16_20:12:28.45257 LOG:  duration: 2086.552 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:12:28.45268 	       relname as relname,
+2026-03-16_20:12:28.45274 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:12:28.45278 	  FROM pg_class
+2026-03-16_20:12:28.45283 	 WHERE relkind = 'r';
+2026-03-16_20:12:28.45287 	
+2026-03-16_20:12:43.41320 LOG:  duration: 2082.343 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:12:43.41330 	       relname as relname,
+2026-03-16_20:12:43.41336 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:12:43.41341 	  FROM pg_class
+2026-03-16_20:12:43.41349 	 WHERE relkind = 'r';
+2026-03-16_20:12:43.41355 	
+2026-03-16_20:12:58.40065 LOG:  duration: 2057.381 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:12:58.40077 	       relname as relname,
+2026-03-16_20:12:58.40084 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:12:58.40097 	  FROM pg_class
+2026-03-16_20:12:58.40103 	 WHERE relkind = 'r';
+2026-03-16_20:12:58.40107 	
+2026-03-16_20:13:13.61164 LOG:  duration: 2268.280 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:13:13.61171 	       relname as relname,
+2026-03-16_20:13:13.61176 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:13:13.61180 	  FROM pg_class
+2026-03-16_20:13:13.61185 	 WHERE relkind = 'r';
+2026-03-16_20:13:13.61189 	
+2026-03-16_20:13:28.45086 LOG:  duration: 2122.372 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:13:28.45235 	       relname as relname,
+2026-03-16_20:13:28.45242 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:13:28.45248 	  FROM pg_class
+2026-03-16_20:13:28.45253 	 WHERE relkind = 'r';
+2026-03-16_20:13:28.45258 	
+2026-03-16_20:13:43.33255 LOG:  duration: 2004.605 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:13:43.33356 	       relname as relname,
+2026-03-16_20:13:43.33361 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:13:43.33366 	  FROM pg_class
+2026-03-16_20:13:43.33374 	 WHERE relkind = 'r';
+2026-03-16_20:13:43.33378 	
+2026-03-16_20:13:58.44039 LOG:  duration: 2098.253 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:13:58.44050 	       relname as relname,
+2026-03-16_20:13:58.44055 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:13:58.44060 	  FROM pg_class
+2026-03-16_20:13:58.44065 	 WHERE relkind = 'r';
+2026-03-16_20:13:58.44156 	
+2026-03-16_20:14:13.34137 LOG:  duration: 2016.372 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:14:13.34146 	       relname as relname,
+2026-03-16_20:14:13.34151 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:14:13.34156 	  FROM pg_class
+2026-03-16_20:14:13.34162 	 WHERE relkind = 'r';
+2026-03-16_20:14:13.34167 	
+2026-03-16_20:14:28.53506 LOG:  duration: 2201.618 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:14:28.53520 	       relname as relname,
+2026-03-16_20:14:28.53525 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:14:28.53530 	  FROM pg_class
+2026-03-16_20:14:28.53535 	 WHERE relkind = 'r';
+2026-03-16_20:14:28.53541 	
+2026-03-16_20:14:43.42485 LOG:  duration: 2098.392 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:14:43.42626 	       relname as relname,
+2026-03-16_20:14:43.42631 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:14:43.42636 	  FROM pg_class
+2026-03-16_20:14:43.42642 	 WHERE relkind = 'r';
+2026-03-16_20:14:43.42646 	
+2026-03-16_20:14:58.58156 LOG:  duration: 2253.095 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:14:58.58168 	       relname as relname,
+2026-03-16_20:14:58.58173 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:14:58.58178 	  FROM pg_class
+2026-03-16_20:14:58.58183 	 WHERE relkind = 'r';
+2026-03-16_20:14:58.58187 	
+2026-03-16_20:15:13.44609 LOG:  duration: 2091.272 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:15:13.44617 	       relname as relname,
+2026-03-16_20:15:13.44622 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:15:13.44629 	  FROM pg_class
+2026-03-16_20:15:13.44633 	 WHERE relkind = 'r';
+2026-03-16_20:15:13.44636 	
+2026-03-16_20:15:28.38059 LOG:  duration: 2025.243 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:15:28.38072 	       relname as relname,
+2026-03-16_20:15:28.38079 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:15:28.38084 	  FROM pg_class
+2026-03-16_20:15:28.38089 	 WHERE relkind = 'r';
+2026-03-16_20:15:28.38093 	
+2026-03-16_20:15:43.42811 LOG:  duration: 2085.136 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:15:43.42822 	       relname as relname,
+2026-03-16_20:15:43.42829 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:15:43.42834 	  FROM pg_class
+2026-03-16_20:15:43.42839 	 WHERE relkind = 'r';
+2026-03-16_20:15:43.42845 	
+2026-03-16_20:15:58.35388 LOG:  duration: 2026.429 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:15:58.35397 	       relname as relname,
+2026-03-16_20:15:58.35402 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:15:58.35408 	  FROM pg_class
+2026-03-16_20:15:58.35412 	 WHERE relkind = 'r';
+2026-03-16_20:15:58.35417 	
+2026-03-16_20:18:04.23223 LOG:  duration: 2290.146 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:18:04.23281 	       relname as relname,
+2026-03-16_20:18:04.23287 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:18:04.23292 	  FROM pg_class
+2026-03-16_20:18:04.23296 	 WHERE relkind = 'r';
+2026-03-16_20:18:04.23300 	
+2026-03-16_20:18:19.29699 LOG:  duration: 2351.038 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:18:19.29862 	       relname as relname,
+2026-03-16_20:18:19.29871 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:18:19.29877 	  FROM pg_class
+2026-03-16_20:18:19.29882 	 WHERE relkind = 'r';
+2026-03-16_20:18:19.29886 	
+2026-03-16_20:18:33.98165 LOG:  duration: 2017.975 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:18:33.98269 	       relname as relname,
+2026-03-16_20:18:33.98276 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:18:33.98282 	  FROM pg_class
+2026-03-16_20:18:33.98295 	 WHERE relkind = 'r';
+2026-03-16_20:18:33.98460 	
+2026-03-16_20:18:48.95715 LOG:  duration: 2004.720 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:18:48.95750 	       relname as relname,
+2026-03-16_20:18:48.95756 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:18:48.95761 	  FROM pg_class
+2026-03-16_20:18:48.95767 	 WHERE relkind = 'r';
+2026-03-16_20:18:48.95772 	
+2026-03-16_20:19:04.20101 LOG:  duration: 2262.926 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:19:04.20109 	       relname as relname,
+2026-03-16_20:19:04.20114 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:19:04.20120 	  FROM pg_class
+2026-03-16_20:19:04.20123 	 WHERE relkind = 'r';
+2026-03-16_20:19:04.20127 	
+2026-03-16_20:19:19.02945 LOG:  duration: 2055.870 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:19:19.03139 	       relname as relname,
+2026-03-16_20:19:19.03144 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:19:19.03148 	  FROM pg_class
+2026-03-16_20:19:19.03152 	 WHERE relkind = 'r';
+2026-03-16_20:19:19.03156 	
+2026-03-16_20:19:33.94276 LOG:  duration: 1996.963 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:19:33.94287 	       relname as relname,
+2026-03-16_20:19:33.94293 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:19:33.94297 	  FROM pg_class
+2026-03-16_20:19:33.94301 	 WHERE relkind = 'r';
+2026-03-16_20:19:33.94305 	
+2026-03-16_20:19:48.97782 LOG:  duration: 2038.705 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:19:48.97897 	       relname as relname,
+2026-03-16_20:19:48.97906 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:19:48.97911 	  FROM pg_class
+2026-03-16_20:19:48.97918 	 WHERE relkind = 'r';
+2026-03-16_20:19:48.98084 	
+2026-03-16_20:20:04.24688 LOG:  duration: 2291.286 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:20:04.24701 	       relname as relname,
+2026-03-16_20:20:04.24706 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:20:04.24713 	  FROM pg_class
+2026-03-16_20:20:04.24719 	 WHERE relkind = 'r';
+2026-03-16_20:20:04.24723 	
+2026-03-16_20:20:19.02249 LOG:  duration: 2070.829 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:20:19.02376 	       relname as relname,
+2026-03-16_20:20:19.02382 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:20:19.02388 	  FROM pg_class
+2026-03-16_20:20:19.02393 	 WHERE relkind = 'r';
+2026-03-16_20:20:19.02397 	
+2026-03-16_20:20:34.00782 LOG:  duration: 2045.490 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:20:34.00793 	       relname as relname,
+2026-03-16_20:20:34.00799 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:20:34.00803 	  FROM pg_class
+2026-03-16_20:20:34.00808 	 WHERE relkind = 'r';
+2026-03-16_20:20:34.00813 	
+2026-03-16_20:20:49.00664 LOG:  duration: 2055.675 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:20:49.00672 	       relname as relname,
+2026-03-16_20:20:49.00678 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:20:49.00682 	  FROM pg_class
+2026-03-16_20:20:49.00686 	 WHERE relkind = 'r';
+2026-03-16_20:20:49.00690 	
+2026-03-16_20:21:04.20846 LOG:  duration: 2249.961 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:21:04.20856 	       relname as relname,
+2026-03-16_20:21:04.20861 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:21:04.20867 	  FROM pg_class
+2026-03-16_20:21:04.20871 	 WHERE relkind = 'r';
+2026-03-16_20:21:04.20876 	
+2026-03-16_20:21:19.05062 LOG:  duration: 2094.942 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:21:19.05156 	       relname as relname,
+2026-03-16_20:21:19.05162 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:21:19.05167 	  FROM pg_class
+2026-03-16_20:21:19.05171 	 WHERE relkind = 'r';
+2026-03-16_20:21:19.05176 	
+2026-03-16_20:21:34.04554 LOG:  duration: 2055.542 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:21:34.04564 	       relname as relname,
+2026-03-16_20:21:34.04569 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:21:34.04574 	  FROM pg_class
+2026-03-16_20:21:34.04653 	 WHERE relkind = 'r';
+2026-03-16_20:21:34.04656 	
+2026-03-16_20:21:48.94950 LOG:  duration: 2011.067 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:21:48.95060 	       relname as relname,
+2026-03-16_20:21:48.95066 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:21:48.95071 	  FROM pg_class
+2026-03-16_20:21:48.95076 	 WHERE relkind = 'r';
+2026-03-16_20:21:48.95080 	
+2026-03-16_20:22:04.06989 LOG:  duration: 2107.917 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:22:04.06995 	       relname as relname,
+2026-03-16_20:22:04.06998 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:22:04.07003 	  FROM pg_class
+2026-03-16_20:22:04.07008 	 WHERE relkind = 'r';
+2026-03-16_20:22:04.07011 	
+2026-03-16_20:22:18.99731 LOG:  duration: 2053.638 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:22:18.99754 	       relname as relname,
+2026-03-16_20:22:18.99763 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:22:18.99786 	  FROM pg_class
+2026-03-16_20:22:18.99791 	 WHERE relkind = 'r';
+2026-03-16_20:22:18.99798 	
+2026-03-16_20:22:33.96745 LOG:  duration: 2014.754 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:22:33.96875 	       relname as relname,
+2026-03-16_20:22:33.96881 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:22:33.96887 	  FROM pg_class
+2026-03-16_20:22:33.96892 	 WHERE relkind = 'r';
+2026-03-16_20:22:33.96897 	
+2026-03-16_20:22:48.93023 LOG:  duration: 1991.076 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:22:48.93138 	       relname as relname,
+2026-03-16_20:22:48.93145 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:22:48.93151 	  FROM pg_class
+2026-03-16_20:22:48.93157 	 WHERE relkind = 'r';
+2026-03-16_20:22:48.93163 	
+2026-03-16_20:23:04.03003 LOG:  duration: 2090.504 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:23:04.03010 	       relname as relname,
+2026-03-16_20:23:04.03015 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:23:04.03019 	  FROM pg_class
+2026-03-16_20:23:04.03023 	 WHERE relkind = 'r';
+2026-03-16_20:23:04.03027 	
+2026-03-16_20:23:19.01632 LOG:  duration: 2064.344 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:23:19.01643 	       relname as relname,
+2026-03-16_20:23:19.01650 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:23:19.01656 	  FROM pg_class
+2026-03-16_20:23:19.01660 	 WHERE relkind = 'r';
+2026-03-16_20:23:19.01665 	
+2026-03-16_20:23:34.03128 LOG:  duration: 2063.693 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:23:34.03139 	       relname as relname,
+2026-03-16_20:23:34.03144 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:23:34.03149 	  FROM pg_class
+2026-03-16_20:23:34.03153 	 WHERE relkind = 'r';
+2026-03-16_20:23:34.03158 	
+2026-03-16_20:23:48.92864 LOG:  duration: 1982.089 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:23:48.92873 	       relname as relname,
+2026-03-16_20:23:48.92878 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:23:48.92883 	  FROM pg_class
+2026-03-16_20:23:48.92888 	 WHERE relkind = 'r';
+2026-03-16_20:23:48.92893 	
+2026-03-16_20:24:04.35956 LOG:  duration: 2421.036 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:24:04.35985 	       relname as relname,
+2026-03-16_20:24:04.35998 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:24:04.36006 	  FROM pg_class
+2026-03-16_20:24:04.36010 	 WHERE relkind = 'r';
+2026-03-16_20:24:04.36015 	
+2026-03-16_20:24:19.23929 LOG:  duration: 2299.525 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:24:19.24076 	       relname as relname,
+2026-03-16_20:24:19.24084 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:24:19.24092 	  FROM pg_class
+2026-03-16_20:24:19.24108 	 WHERE relkind = 'r';
+2026-03-16_20:24:19.24117 	
+2026-03-16_20:24:33.93502 LOG:  duration: 1996.868 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:24:33.93592 	       relname as relname,
+2026-03-16_20:24:33.93597 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:24:33.93601 	  FROM pg_class
+2026-03-16_20:24:33.93604 	 WHERE relkind = 'r';
+2026-03-16_20:24:33.93613 	
+2026-03-16_20:24:48.92529 LOG:  duration: 1986.551 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:24:48.92836 	       relname as relname,
+2026-03-16_20:24:48.92843 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:24:48.92850 	  FROM pg_class
+2026-03-16_20:24:48.92856 	 WHERE relkind = 'r';
+2026-03-16_20:24:48.92861 	
+2026-03-16_20:25:04.42626 LOG:  duration: 2485.037 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:25:04.42636 	       relname as relname,
+2026-03-16_20:25:04.42642 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:25:04.42647 	  FROM pg_class
+2026-03-16_20:25:04.42652 	 WHERE relkind = 'r';
+2026-03-16_20:25:04.42658 	
+2026-03-16_20:25:19.19862 LOG:  duration: 2257.105 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:25:19.19998 	       relname as relname,
+2026-03-16_20:25:19.20003 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:25:19.20010 	  FROM pg_class
+2026-03-16_20:25:19.20015 	 WHERE relkind = 'r';
+2026-03-16_20:25:19.20021 	
+2026-03-16_20:25:34.21755 LOG:  duration: 2268.651 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:25:34.21766 	       relname as relname,
+2026-03-16_20:25:34.21772 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:25:34.21776 	  FROM pg_class
+2026-03-16_20:25:34.21780 	 WHERE relkind = 'r';
+2026-03-16_20:25:34.21784 	
+2026-03-16_20:25:49.12887 LOG:  duration: 2190.913 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:25:49.12899 	       relname as relname,
+2026-03-16_20:25:49.12904 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:25:49.12908 	  FROM pg_class
+2026-03-16_20:25:49.12913 	 WHERE relkind = 'r';
+2026-03-16_20:25:49.12917 	
+2026-03-16_20:26:04.12206 LOG:  duration: 2184.669 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:26:04.12216 	       relname as relname,
+2026-03-16_20:26:04.12220 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:26:04.12224 	  FROM pg_class
+2026-03-16_20:26:04.12228 	 WHERE relkind = 'r';
+2026-03-16_20:26:04.12232 	
+2026-03-16_20:26:19.11044 LOG:  duration: 2168.728 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:26:19.11055 	       relname as relname,
+2026-03-16_20:26:19.11059 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:26:19.11063 	  FROM pg_class
+2026-03-16_20:26:19.11066 	 WHERE relkind = 'r';
+2026-03-16_20:26:19.11070 	
+2026-03-16_20:26:33.96966 LOG:  duration: 2033.917 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:26:33.96974 	       relname as relname,
+2026-03-16_20:26:33.96978 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:26:33.96983 	  FROM pg_class
+2026-03-16_20:26:33.96988 	 WHERE relkind = 'r';
+2026-03-16_20:26:33.96993 	
+2026-03-16_20:26:49.01227 LOG:  duration: 2057.051 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:26:49.01238 	       relname as relname,
+2026-03-16_20:26:49.01243 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:26:49.01247 	  FROM pg_class
+2026-03-16_20:26:49.01251 	 WHERE relkind = 'r';
+2026-03-16_20:26:49.01255 	
+2026-03-16_20:27:04.19834 LOG:  duration: 2229.734 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:27:04.19843 	       relname as relname,
+2026-03-16_20:27:04.19848 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:27:04.19852 	  FROM pg_class
+2026-03-16_20:27:04.19857 	 WHERE relkind = 'r';
+2026-03-16_20:27:04.19862 	
+2026-03-16_20:27:19.21400 LOG:  duration: 2283.032 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:27:19.21411 	       relname as relname,
+2026-03-16_20:27:19.21415 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:27:19.21419 	  FROM pg_class
+2026-03-16_20:27:19.21445 	 WHERE relkind = 'r';
+2026-03-16_20:27:19.21448 	
+2026-03-16_20:27:34.05820 LOG:  duration: 2120.989 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:27:34.05968 	       relname as relname,
+2026-03-16_20:27:34.05975 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:27:34.05981 	  FROM pg_class
+2026-03-16_20:27:34.05986 	 WHERE relkind = 'r';
+2026-03-16_20:27:34.05992 	
+2026-03-16_20:27:49.03882 LOG:  duration: 2085.247 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:27:49.03893 	       relname as relname,
+2026-03-16_20:27:49.03900 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:27:49.03905 	  FROM pg_class
+2026-03-16_20:27:49.03909 	 WHERE relkind = 'r';
+2026-03-16_20:27:49.03914 	
+2026-03-16_20:28:04.09094 LOG:  duration: 2107.966 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:28:04.09105 	       relname as relname,
+2026-03-16_20:28:04.09111 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:28:04.09116 	  FROM pg_class
+2026-03-16_20:28:04.09122 	 WHERE relkind = 'r';
+2026-03-16_20:28:04.09127 	
+2026-03-16_20:28:19.04418 LOG:  duration: 2108.590 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:28:19.04572 	       relname as relname,
+2026-03-16_20:28:19.04579 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:28:19.04586 	  FROM pg_class
+2026-03-16_20:28:19.04592 	 WHERE relkind = 'r';
+2026-03-16_20:28:19.04598 	
+2026-03-16_20:28:33.97137 LOG:  duration: 2033.254 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:28:33.97147 	       relname as relname,
+2026-03-16_20:28:33.97153 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:28:33.97159 	  FROM pg_class
+2026-03-16_20:28:33.97164 	 WHERE relkind = 'r';
+2026-03-16_20:28:33.97170 	
+2026-03-16_20:28:49.03552 LOG:  duration: 2100.310 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:28:49.03661 	       relname as relname,
+2026-03-16_20:28:49.03668 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:28:49.03675 	  FROM pg_class
+2026-03-16_20:28:49.03680 	 WHERE relkind = 'r';
+2026-03-16_20:28:49.03685 	
+2026-03-16_20:29:04.12067 LOG:  duration: 2182.307 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:29:04.12190 	       relname as relname,
+2026-03-16_20:29:04.12198 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:29:04.12204 	  FROM pg_class
+2026-03-16_20:29:04.12210 	 WHERE relkind = 'r';
+2026-03-16_20:29:04.12215 	
+2026-03-16_20:29:19.01673 LOG:  duration: 2079.381 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:29:19.01682 	       relname as relname,
+2026-03-16_20:29:19.01689 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:29:19.01694 	  FROM pg_class
+2026-03-16_20:29:19.01700 	 WHERE relkind = 'r';
+2026-03-16_20:29:19.01705 	
+2026-03-16_20:29:33.98287 LOG:  duration: 2048.591 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:29:33.98298 	       relname as relname,
+2026-03-16_20:29:33.98304 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:29:33.98309 	  FROM pg_class
+2026-03-16_20:29:33.98314 	 WHERE relkind = 'r';
+2026-03-16_20:29:33.98319 	
+2026-03-16_20:29:48.97103 LOG:  duration: 2030.419 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:29:48.97113 	       relname as relname,
+2026-03-16_20:29:48.97124 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:29:48.97129 	  FROM pg_class
+2026-03-16_20:29:48.97134 	 WHERE relkind = 'r';
+2026-03-16_20:29:48.97138 	
+2026-03-16_20:30:04.18337 LOG:  duration: 2254.192 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:30:04.18346 	       relname as relname,
+2026-03-16_20:30:04.18354 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:30:04.18359 	  FROM pg_class
+2026-03-16_20:30:04.18364 	 WHERE relkind = 'r';
+2026-03-16_20:30:04.18369 	
+2026-03-16_20:30:19.11595 LOG:  duration: 2169.723 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:30:19.11764 	       relname as relname,
+2026-03-16_20:30:19.11771 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:30:19.11776 	  FROM pg_class
+2026-03-16_20:30:19.11781 	 WHERE relkind = 'r';
+2026-03-16_20:30:19.11786 	
+2026-03-16_20:30:33.97369 LOG:  duration: 2033.165 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:30:33.97379 	       relname as relname,
+2026-03-16_20:30:33.97383 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:30:33.97387 	  FROM pg_class
+2026-03-16_20:30:33.97391 	 WHERE relkind = 'r';
+2026-03-16_20:30:33.97394 	
+2026-03-16_20:30:48.95671 LOG:  duration: 2020.262 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:30:48.95682 	       relname as relname,
+2026-03-16_20:30:48.95688 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:30:48.95693 	  FROM pg_class
+2026-03-16_20:30:48.95697 	 WHERE relkind = 'r';
+2026-03-16_20:30:48.95703 	
+2026-03-16_20:31:03.95623 LOG:  duration: 1997.861 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:31:03.95763 	       relname as relname,
+2026-03-16_20:31:03.95768 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:31:03.95771 	  FROM pg_class
+2026-03-16_20:31:03.95773 	 WHERE relkind = 'r';
+2026-03-16_20:31:03.95776 	
+2026-03-16_20:31:19.02537 LOG:  duration: 2090.276 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:31:19.02546 	       relname as relname,
+2026-03-16_20:31:19.02552 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:31:19.02557 	  FROM pg_class
+2026-03-16_20:31:19.02562 	 WHERE relkind = 'r';
+2026-03-16_20:31:19.02567 	
+2026-03-16_20:31:34.02527 LOG:  duration: 2088.022 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:31:34.02539 	       relname as relname,
+2026-03-16_20:31:34.02546 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:31:34.02552 	  FROM pg_class
+2026-03-16_20:31:34.02556 	 WHERE relkind = 'r';
+2026-03-16_20:31:34.02562 	
+2026-03-16_20:31:49.01479 LOG:  duration: 2076.995 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:31:49.01589 	       relname as relname,
+2026-03-16_20:31:49.01596 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:31:49.01602 	  FROM pg_class
+2026-03-16_20:31:49.01607 	 WHERE relkind = 'r';
+2026-03-16_20:31:49.01612 	
+2026-03-16_20:32:04.28154 LOG:  duration: 2337.485 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:32:04.28160 	       relname as relname,
+2026-03-16_20:32:04.28164 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:32:04.28168 	  FROM pg_class
+2026-03-16_20:32:04.28172 	 WHERE relkind = 'r';
+2026-03-16_20:32:04.28176 	
+2026-03-16_20:32:18.98800 LOG:  duration: 2054.534 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:32:18.98808 	       relname as relname,
+2026-03-16_20:32:18.98812 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:32:18.98820 	  FROM pg_class
+2026-03-16_20:32:18.98825 	 WHERE relkind = 'r';
+2026-03-16_20:32:18.98829 	
+2026-03-16_20:32:34.01626 LOG:  duration: 2059.012 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:32:34.01634 	       relname as relname,
+2026-03-16_20:32:34.01638 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:32:34.01640 	  FROM pg_class
+2026-03-16_20:32:34.01643 	 WHERE relkind = 'r';
+2026-03-16_20:32:34.01648 	
+2026-03-16_20:32:48.99562 LOG:  duration: 2055.030 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:32:48.99571 	       relname as relname,
+2026-03-16_20:32:48.99577 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:32:48.99581 	  FROM pg_class
+2026-03-16_20:32:48.99585 	 WHERE relkind = 'r';
+2026-03-16_20:32:48.99588 	
+2026-03-16_20:33:04.09160 LOG:  duration: 2152.511 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:33:04.09165 	       relname as relname,
+2026-03-16_20:33:04.09168 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:33:04.09175 	  FROM pg_class
+2026-03-16_20:33:04.09179 	 WHERE relkind = 'r';
+2026-03-16_20:33:04.09185 	
+2026-03-16_20:33:18.92997 LOG:  duration: 1986.528 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:33:18.93007 	       relname as relname,
+2026-03-16_20:33:18.93013 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:33:18.93017 	  FROM pg_class
+2026-03-16_20:33:18.93021 	 WHERE relkind = 'r';
+2026-03-16_20:33:18.93025 	
+2026-03-16_20:33:33.94231 LOG:  duration: 2008.241 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:33:33.94239 	       relname as relname,
+2026-03-16_20:33:33.94244 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:33:33.94248 	  FROM pg_class
+2026-03-16_20:33:33.94252 	 WHERE relkind = 'r';
+2026-03-16_20:33:33.94256 	
+2026-03-16_20:33:48.93673 LOG:  duration: 1998.651 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:33:48.93682 	       relname as relname,
+2026-03-16_20:33:48.93686 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:33:48.93690 	  FROM pg_class
+2026-03-16_20:33:48.93695 	 WHERE relkind = 'r';
+2026-03-16_20:33:48.93698 	
+2026-03-16_20:34:04.14542 LOG:  duration: 2204.136 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:34:04.14551 	       relname as relname,
+2026-03-16_20:34:04.14555 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:34:04.14559 	  FROM pg_class
+2026-03-16_20:34:04.14562 	 WHERE relkind = 'r';
+2026-03-16_20:34:04.14565 	
+2026-03-16_20:34:18.92452 LOG:  duration: 1973.114 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:34:18.92462 	       relname as relname,
+2026-03-16_20:34:18.92466 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:34:18.92469 	  FROM pg_class
+2026-03-16_20:34:18.92473 	 WHERE relkind = 'r';
+2026-03-16_20:34:18.92476 	
+2026-03-16_20:34:33.97003 LOG:  duration: 2038.282 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:34:33.97012 	       relname as relname,
+2026-03-16_20:34:33.97016 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:34:33.97020 	  FROM pg_class
+2026-03-16_20:34:33.97023 	 WHERE relkind = 'r';
+2026-03-16_20:34:33.97027 	
+2026-03-16_20:34:48.93161 LOG:  duration: 1993.046 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:34:48.93170 	       relname as relname,
+2026-03-16_20:34:48.93174 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:34:48.93177 	  FROM pg_class
+2026-03-16_20:34:48.93180 	 WHERE relkind = 'r';
+2026-03-16_20:34:48.93183 	
+2026-03-16_20:35:03.94683 LOG:  duration: 2001.968 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:35:03.94690 	       relname as relname,
+2026-03-16_20:35:03.94695 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:35:03.94699 	  FROM pg_class
+2026-03-16_20:35:03.94703 	 WHERE relkind = 'r';
+2026-03-16_20:35:03.94707 	
+2026-03-16_20:35:19.06350 LOG:  duration: 2110.743 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:35:19.06361 	       relname as relname,
+2026-03-16_20:35:19.06367 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:35:19.06372 	  FROM pg_class
+2026-03-16_20:35:19.06377 	 WHERE relkind = 'r';
+2026-03-16_20:35:19.06383 	
+2026-03-16_20:35:33.99420 LOG:  duration: 2033.470 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:35:33.99428 	       relname as relname,
+2026-03-16_20:35:33.99432 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:35:33.99437 	  FROM pg_class
+2026-03-16_20:35:33.99440 	 WHERE relkind = 'r';
+2026-03-16_20:35:33.99443 	
+2026-03-16_20:35:48.92468 LOG:  duration: 1987.405 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:35:48.92496 	       relname as relname,
+2026-03-16_20:35:48.92501 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:35:48.92505 	  FROM pg_class
+2026-03-16_20:35:48.92509 	 WHERE relkind = 'r';
+2026-03-16_20:35:48.92512 	
+2026-03-16_20:36:04.11682 LOG:  duration: 2154.218 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:36:04.11697 	       relname as relname,
+2026-03-16_20:36:04.11708 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:36:04.11711 	  FROM pg_class
+2026-03-16_20:36:04.11714 	 WHERE relkind = 'r';
+2026-03-16_20:36:04.11717 	
+2026-03-16_20:36:18.92936 LOG:  duration: 1978.375 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:36:18.92943 	       relname as relname,
+2026-03-16_20:36:18.92946 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:36:18.92948 	  FROM pg_class
+2026-03-16_20:36:18.92951 	 WHERE relkind = 'r';
+2026-03-16_20:36:18.92957 	
+2026-03-16_20:36:34.09747 LOG:  duration: 2158.032 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:36:34.09757 	       relname as relname,
+2026-03-16_20:36:34.09762 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:36:34.09767 	  FROM pg_class
+2026-03-16_20:36:34.09770 	 WHERE relkind = 'r';
+2026-03-16_20:36:34.09774 	
+2026-03-16_20:36:48.91529 LOG:  duration: 1973.319 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:36:48.91538 	       relname as relname,
+2026-03-16_20:36:48.91545 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:36:48.91550 	  FROM pg_class
+2026-03-16_20:36:48.91554 	 WHERE relkind = 'r';
+2026-03-16_20:36:48.91559 	
+2026-03-16_20:37:04.06791 LOG:  duration: 2123.144 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:37:04.06805 	       relname as relname,
+2026-03-16_20:37:04.06819 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:37:04.06825 	  FROM pg_class
+2026-03-16_20:37:04.06833 	 WHERE relkind = 'r';
+2026-03-16_20:37:04.06838 	
+2026-03-16_20:37:18.93212 LOG:  duration: 1977.818 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:37:18.93223 	       relname as relname,
+2026-03-16_20:37:18.93229 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:37:18.93233 	  FROM pg_class
+2026-03-16_20:37:18.93238 	 WHERE relkind = 'r';
+2026-03-16_20:37:18.93245 	
+2026-03-16_20:37:33.97719 LOG:  duration: 2032.768 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:37:33.97730 	       relname as relname,
+2026-03-16_20:37:33.97735 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:37:33.97740 	  FROM pg_class
+2026-03-16_20:37:33.97744 	 WHERE relkind = 'r';
+2026-03-16_20:37:33.97748 	
+2026-03-16_20:37:49.01696 LOG:  duration: 2057.578 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:37:49.01706 	       relname as relname,
+2026-03-16_20:37:49.01711 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:37:49.01717 	  FROM pg_class
+2026-03-16_20:37:49.01723 	 WHERE relkind = 'r';
+2026-03-16_20:37:49.01728 	
+2026-03-16_20:38:04.03727 LOG:  duration: 2100.776 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:38:04.03739 	       relname as relname,
+2026-03-16_20:38:04.03757 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:38:04.03765 	  FROM pg_class
+2026-03-16_20:38:04.03771 	 WHERE relkind = 'r';
+2026-03-16_20:38:04.03776 	
+2026-03-16_20:38:18.91827 LOG:  duration: 1978.049 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:38:18.91839 	       relname as relname,
+2026-03-16_20:38:18.91844 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:38:18.91851 	  FROM pg_class
+2026-03-16_20:38:18.91856 	 WHERE relkind = 'r';
+2026-03-16_20:38:18.91861 	
+2026-03-16_20:38:33.99795 LOG:  duration: 2040.631 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:38:33.99808 	       relname as relname,
+2026-03-16_20:38:33.99814 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:38:33.99819 	  FROM pg_class
+2026-03-16_20:38:33.99825 	 WHERE relkind = 'r';
+2026-03-16_20:38:33.99830 	
+2026-03-16_20:38:48.94113 LOG:  duration: 1983.582 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:38:48.94137 	       relname as relname,
+2026-03-16_20:38:48.94143 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:38:48.94153 	  FROM pg_class
+2026-03-16_20:38:48.94157 	 WHERE relkind = 'r';
+2026-03-16_20:38:48.94163 	
+2026-03-16_20:39:04.01854 LOG:  duration: 2046.497 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:39:04.01865 	       relname as relname,
+2026-03-16_20:39:04.01870 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:39:04.01875 	  FROM pg_class
+2026-03-16_20:39:04.01880 	 WHERE relkind = 'r';
+2026-03-16_20:39:04.01885 	
+2026-03-16_20:39:19.00211 LOG:  duration: 2043.121 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:39:19.00220 	       relname as relname,
+2026-03-16_20:39:19.00225 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:39:19.00229 	  FROM pg_class
+2026-03-16_20:39:19.00233 	 WHERE relkind = 'r';
+2026-03-16_20:39:19.00237 	
+2026-03-16_20:39:33.93507 LOG:  duration: 1984.101 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:39:33.93515 	       relname as relname,
+2026-03-16_20:39:33.93521 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:39:33.93526 	  FROM pg_class
+2026-03-16_20:39:33.93530 	 WHERE relkind = 'r';
+2026-03-16_20:39:33.93535 	
+2026-03-16_20:39:48.92195 LOG:  duration: 1982.823 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:39:48.92205 	       relname as relname,
+2026-03-16_20:39:48.92211 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:39:48.92215 	  FROM pg_class
+2026-03-16_20:39:48.92221 	 WHERE relkind = 'r';
+2026-03-16_20:39:48.92225 	
+2026-03-16_20:40:04.15832 LOG:  duration: 2199.108 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:40:04.15985 	       relname as relname,
+2026-03-16_20:40:04.15991 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:40:04.15996 	  FROM pg_class
+2026-03-16_20:40:04.16001 	 WHERE relkind = 'r';
+2026-03-16_20:40:04.16005 	
+2026-03-16_20:40:18.93573 LOG:  duration: 1997.674 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:40:18.93585 	       relname as relname,
+2026-03-16_20:40:18.93591 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:40:18.93596 	  FROM pg_class
+2026-03-16_20:40:18.93601 	 WHERE relkind = 'r';
+2026-03-16_20:40:18.93605 	
+2026-03-16_20:40:34.07050 LOG:  duration: 2129.310 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:40:34.07060 	       relname as relname,
+2026-03-16_20:40:34.07066 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:40:34.07071 	  FROM pg_class
+2026-03-16_20:40:34.07077 	 WHERE relkind = 'r';
+2026-03-16_20:40:34.07082 	
+2026-03-16_20:40:48.93607 LOG:  duration: 1998.986 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:40:48.93731 	       relname as relname,
+2026-03-16_20:40:48.93737 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:40:48.93742 	  FROM pg_class
+2026-03-16_20:40:48.93749 	 WHERE relkind = 'r';
+2026-03-16_20:40:48.93753 	
+2026-03-16_20:41:03.94856 LOG:  duration: 2012.980 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:41:03.94962 	       relname as relname,
+2026-03-16_20:41:03.94969 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:41:03.94975 	  FROM pg_class
+2026-03-16_20:41:03.94980 	 WHERE relkind = 'r';
+2026-03-16_20:41:03.94985 	
+2026-03-16_20:41:18.97702 LOG:  duration: 2046.612 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:41:18.97712 	       relname as relname,
+2026-03-16_20:41:18.97718 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:41:18.97723 	  FROM pg_class
+2026-03-16_20:41:18.97727 	 WHERE relkind = 'r';
+2026-03-16_20:41:18.97732 	
+2026-03-16_20:41:34.04224 LOG:  duration: 2095.928 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:41:34.04233 	       relname as relname,
+2026-03-16_20:41:34.04237 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:41:34.04242 	  FROM pg_class
+2026-03-16_20:41:34.04246 	 WHERE relkind = 'r';
+2026-03-16_20:41:34.04250 	
+2026-03-16_20:41:48.99925 LOG:  duration: 2060.156 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:41:48.99946 	       relname as relname,
+2026-03-16_20:41:48.99952 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:41:48.99957 	  FROM pg_class
+2026-03-16_20:41:48.99962 	 WHERE relkind = 'r';
+2026-03-16_20:41:48.99966 	
+2026-03-16_20:42:03.98945 LOG:  duration: 2054.099 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:42:03.99063 	       relname as relname,
+2026-03-16_20:42:03.99071 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:42:03.99075 	  FROM pg_class
+2026-03-16_20:42:03.99089 	 WHERE relkind = 'r';
+2026-03-16_20:42:03.99093 	
+2026-03-16_20:42:18.92957 LOG:  duration: 1989.559 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:42:18.92967 	       relname as relname,
+2026-03-16_20:42:18.92972 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:42:18.92976 	  FROM pg_class
+2026-03-16_20:42:18.92980 	 WHERE relkind = 'r';
+2026-03-16_20:42:18.92984 	
+2026-03-16_20:42:33.96518 LOG:  duration: 2033.145 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:42:33.96528 	       relname as relname,
+2026-03-16_20:42:33.96533 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:42:33.96538 	  FROM pg_class
+2026-03-16_20:42:33.96544 	 WHERE relkind = 'r';
+2026-03-16_20:42:33.96549 	
+2026-03-16_20:42:48.94534 LOG:  duration: 2007.844 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:42:48.94544 	       relname as relname,
+2026-03-16_20:42:48.94550 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:42:48.94554 	  FROM pg_class
+2026-03-16_20:42:48.94559 	 WHERE relkind = 'r';
+2026-03-16_20:42:48.94563 	
+2026-03-16_20:43:04.19858 LOG:  duration: 2233.775 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:43:04.20017 	       relname as relname,
+2026-03-16_20:43:04.20024 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:43:04.20029 	  FROM pg_class
+2026-03-16_20:43:04.20034 	 WHERE relkind = 'r';
+2026-03-16_20:43:04.20039 	
+2026-03-16_20:43:19.39868 LOG:  duration: 2420.616 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:43:19.39881 	       relname as relname,
+2026-03-16_20:43:19.39886 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:43:19.39891 	  FROM pg_class
+2026-03-16_20:43:19.39895 	 WHERE relkind = 'r';
+2026-03-16_20:43:19.39899 	
+2026-03-16_20:43:34.36569 LOG:  duration: 2296.450 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:43:34.36578 	       relname as relname,
+2026-03-16_20:43:34.36583 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:43:34.36589 	  FROM pg_class
+2026-03-16_20:43:34.36594 	 WHERE relkind = 'r';
+2026-03-16_20:43:34.36599 	
+2026-03-16_20:43:49.01394 LOG:  duration: 2064.493 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:43:49.01403 	       relname as relname,
+2026-03-16_20:43:49.01408 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:43:49.01412 	  FROM pg_class
+2026-03-16_20:43:49.01416 	 WHERE relkind = 'r';
+2026-03-16_20:43:49.01420 	
+2026-03-16_20:44:04.17678 LOG:  duration: 2240.609 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:44:04.17685 	       relname as relname,
+2026-03-16_20:44:04.17691 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:44:04.17695 	  FROM pg_class
+2026-03-16_20:44:04.17700 	 WHERE relkind = 'r';
+2026-03-16_20:44:04.17705 	
+2026-03-16_20:44:19.03711 LOG:  duration: 2093.961 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:44:19.03723 	       relname as relname,
+2026-03-16_20:44:19.03728 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:44:19.03734 	  FROM pg_class
+2026-03-16_20:44:19.03741 	 WHERE relkind = 'r';
+2026-03-16_20:44:19.03746 	
+2026-03-16_20:44:33.99662 LOG:  duration: 2039.252 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:44:33.99810 	       relname as relname,
+2026-03-16_20:44:33.99819 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:44:33.99845 	  FROM pg_class
+2026-03-16_20:44:33.99851 	 WHERE relkind = 'r';
+2026-03-16_20:44:33.99856 	
+2026-03-16_20:44:48.93124 LOG:  duration: 1981.547 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:44:48.93139 	       relname as relname,
+2026-03-16_20:44:48.93145 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:44:48.93150 	  FROM pg_class
+2026-03-16_20:44:48.93155 	 WHERE relkind = 'r';
+2026-03-16_20:44:48.93160 	
+2026-03-16_20:45:03.99320 LOG:  duration: 2055.688 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:45:03.99328 	       relname as relname,
+2026-03-16_20:45:03.99332 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:45:03.99338 	  FROM pg_class
+2026-03-16_20:45:03.99342 	 WHERE relkind = 'r';
+2026-03-16_20:45:03.99345 	
+2026-03-16_20:45:18.95022 LOG:  duration: 1999.595 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:45:18.95033 	       relname as relname,
+2026-03-16_20:45:18.95039 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:45:18.95045 	  FROM pg_class
+2026-03-16_20:45:18.95049 	 WHERE relkind = 'r';
+2026-03-16_20:45:18.95054 	
+2026-03-16_20:45:34.26432 LOG:  duration: 2325.536 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:45:34.26512 	       relname as relname,
+2026-03-16_20:45:34.26517 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:45:34.26522 	  FROM pg_class
+2026-03-16_20:45:34.26527 	 WHERE relkind = 'r';
+2026-03-16_20:45:34.26533 	
+2026-03-16_20:45:49.14830 LOG:  duration: 2199.676 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:45:49.14840 	       relname as relname,
+2026-03-16_20:45:49.14844 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:45:49.14849 	  FROM pg_class
+2026-03-16_20:45:49.14853 	 WHERE relkind = 'r';
+2026-03-16_20:45:49.14857 	
+2026-03-16_20:46:04.49672 LOG:  duration: 2558.570 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:46:04.49852 	       relname as relname,
+2026-03-16_20:46:04.49862 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:46:04.49872 	  FROM pg_class
+2026-03-16_20:46:04.49880 	 WHERE relkind = 'r';
+2026-03-16_20:46:04.49885 	
+2026-03-16_20:46:19.07377 LOG:  duration: 2125.691 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:46:19.07387 	       relname as relname,
+2026-03-16_20:46:19.07392 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:46:19.07398 	  FROM pg_class
+2026-03-16_20:46:19.07404 	 WHERE relkind = 'r';
+2026-03-16_20:46:19.07409 	
+2026-03-16_20:46:34.06111 LOG:  duration: 2112.377 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:46:34.06123 	       relname as relname,
+2026-03-16_20:46:34.06132 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:46:34.06137 	  FROM pg_class
+2026-03-16_20:46:34.06145 	 WHERE relkind = 'r';
+2026-03-16_20:46:34.06151 	
+2026-03-16_20:46:49.08906 LOG:  duration: 2136.421 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:46:49.08916 	       relname as relname,
+2026-03-16_20:46:49.08922 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:46:49.08926 	  FROM pg_class
+2026-03-16_20:46:49.08931 	 WHERE relkind = 'r';
+2026-03-16_20:46:49.08935 	
+2026-03-16_20:47:04.11265 LOG:  duration: 2140.631 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:47:04.11280 	       relname as relname,
+2026-03-16_20:47:04.11285 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:47:04.11289 	  FROM pg_class
+2026-03-16_20:47:04.11294 	 WHERE relkind = 'r';
+2026-03-16_20:47:04.11305 	
+2026-03-16_20:47:19.05260 LOG:  duration: 2106.355 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:47:19.05272 	       relname as relname,
+2026-03-16_20:47:19.05277 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:47:19.05282 	  FROM pg_class
+2026-03-16_20:47:19.05288 	 WHERE relkind = 'r';
+2026-03-16_20:47:19.05292 	
+2026-03-16_20:47:33.92863 LOG:  duration: 1990.230 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:47:33.92958 	       relname as relname,
+2026-03-16_20:47:33.92962 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:47:33.92966 	  FROM pg_class
+2026-03-16_20:47:33.92973 	 WHERE relkind = 'r';
+2026-03-16_20:47:33.92977 	
+2026-03-16_20:47:49.04730 LOG:  duration: 2084.366 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:47:49.04832 	       relname as relname,
+2026-03-16_20:47:49.04839 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:47:49.04843 	  FROM pg_class
+2026-03-16_20:47:49.04847 	 WHERE relkind = 'r';
+2026-03-16_20:47:49.04852 	
+2026-03-16_20:48:04.67875 LOG:  duration: 2718.336 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:48:04.68031 	       relname as relname,
+2026-03-16_20:48:04.68036 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:48:04.68042 	  FROM pg_class
+2026-03-16_20:48:04.68046 	 WHERE relkind = 'r';
+2026-03-16_20:48:04.68051 	
+2026-03-16_20:48:19.01473 LOG:  duration: 2073.018 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:48:19.01483 	       relname as relname,
+2026-03-16_20:48:19.01488 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:48:19.01493 	  FROM pg_class
+2026-03-16_20:48:19.01497 	 WHERE relkind = 'r';
+2026-03-16_20:48:19.01502 	
+2026-03-16_20:48:33.89346 LOG:  duration: 1950.715 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:48:33.89467 	       relname as relname,
+2026-03-16_20:48:33.89473 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:48:33.89479 	  FROM pg_class
+2026-03-16_20:48:33.89485 	 WHERE relkind = 'r';
+2026-03-16_20:48:33.89489 	
+2026-03-16_20:48:48.99301 LOG:  duration: 2051.146 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:48:48.99313 	       relname as relname,
+2026-03-16_20:48:48.99318 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:48:48.99324 	  FROM pg_class
+2026-03-16_20:48:48.99329 	 WHERE relkind = 'r';
+2026-03-16_20:48:48.99334 	
+2026-03-16_20:49:03.97838 LOG:  duration: 2043.443 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:49:03.97845 	       relname as relname,
+2026-03-16_20:49:03.97849 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:49:03.97853 	  FROM pg_class
+2026-03-16_20:49:03.97857 	 WHERE relkind = 'r';
+2026-03-16_20:49:03.97860 	
+2026-03-16_20:49:19.02815 LOG:  duration: 2086.508 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:49:19.02827 	       relname as relname,
+2026-03-16_20:49:19.02834 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:49:19.02839 	  FROM pg_class
+2026-03-16_20:49:19.02844 	 WHERE relkind = 'r';
+2026-03-16_20:49:19.02849 	
+2026-03-16_20:49:33.87489 LOG:  duration: 1939.202 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:49:33.87668 	       relname as relname,
+2026-03-16_20:49:33.87689 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:49:33.87705 	  FROM pg_class
+2026-03-16_20:49:33.87720 	 WHERE relkind = 'r';
+2026-03-16_20:49:33.87727 	
+2026-03-16_20:49:48.91706 LOG:  duration: 1966.145 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:49:48.91717 	       relname as relname,
+2026-03-16_20:49:48.91722 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:49:48.91728 	  FROM pg_class
+2026-03-16_20:49:48.91732 	 WHERE relkind = 'r';
+2026-03-16_20:49:48.91737 	
+2026-03-16_20:50:03.99974 LOG:  duration: 2038.467 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:50:03.99981 	       relname as relname,
+2026-03-16_20:50:03.99986 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:50:03.99989 	  FROM pg_class
+2026-03-16_20:50:03.99993 	 WHERE relkind = 'r';
+2026-03-16_20:50:03.99996 	
+2026-03-16_20:50:18.93572 LOG:  duration: 1986.577 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:50:18.93583 	       relname as relname,
+2026-03-16_20:50:18.93588 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:50:18.93598 	  FROM pg_class
+2026-03-16_20:50:18.93603 	 WHERE relkind = 'r';
+2026-03-16_20:50:18.93607 	
+2026-03-16_20:50:33.97925 LOG:  duration: 2033.736 ms  statement: SELECT relnamespace::regnamespace as schemaname,
+2026-03-16_20:50:33.97936 	       relname as relname,
+2026-03-16_20:50:33.97941 	       pg_total_relation_size(oid) bytes
+2026-03-16_20:50:33.97946 	  FROM pg_class
+2026-03-16_20:50:33.97951 	 WHERE relkind = 'r';
+2026-03-16_20:50:33.97956 	

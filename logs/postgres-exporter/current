@@ -1,0 +1,14 @@
+2026-03-16_20:02:50.86776 ts=2026-03-16T20:02:50.867Z caller=main.go:86 level=warn msg="Error loading config" err="Error opening config file \"postgres_exporter.yml\": open postgres_exporter.yml: no such file or directory"
+2026-03-16_20:02:50.86798 ts=2026-03-16T20:02:50.867Z caller=proc.go:285 msg="Excluded databases" databases=[]
+2026-03-16_20:02:50.86819 ts=2026-03-16T20:02:50.867Z caller=main.go:99 level=warn msg="The extended queries.yaml config is DEPRECATED" file=/var/opt/gitlab/postgres-exporter/queries.yaml
+2026-03-16_20:02:50.86934 ts=2026-03-16T20:02:50.869Z caller=tls_config.go:274 level=info msg="Listening on" address=127.0.0.1:9187
+2026-03-16_20:02:50.86941 ts=2026-03-16T20:02:50.869Z caller=tls_config.go:277 level=info msg="TLS is disabled." http2=false address=127.0.0.1:9187
+2026-03-16_20:02:56.32148 ts=2026-03-16T20:02:56.321Z caller=server.go:74 level=info msg="Established new database connection" fingerprint=/var/opt/gitlab/postgresql:5432
+2026-03-16_20:02:56.32953 ts=2026-03-16T20:02:56.329Z caller=postgres_exporter.go:613 level=info msg="Semantic version changed" server=/var/opt/gitlab/postgresql:5432 from=0.0.0 to=16.11.0
+2026-03-16_20:03:16.74996 ts=2026-03-16T20:03:16.749Z caller=main.go:86 level=warn msg="Error loading config" err="Error opening config file \"postgres_exporter.yml\": open postgres_exporter.yml: no such file or directory"
+2026-03-16_20:03:16.75027 ts=2026-03-16T20:03:16.749Z caller=proc.go:285 msg="Excluded databases" databases=[]
+2026-03-16_20:03:16.75034 ts=2026-03-16T20:03:16.749Z caller=main.go:99 level=warn msg="The extended queries.yaml config is DEPRECATED" file=/var/opt/gitlab/postgres-exporter/queries.yaml
+2026-03-16_20:03:16.75064 ts=2026-03-16T20:03:16.750Z caller=tls_config.go:274 level=info msg="Listening on" address=127.0.0.1:9187
+2026-03-16_20:03:16.75078 ts=2026-03-16T20:03:16.750Z caller=tls_config.go:277 level=info msg="TLS is disabled." http2=false address=127.0.0.1:9187
+2026-03-16_20:03:26.31642 ts=2026-03-16T20:03:26.316Z caller=server.go:74 level=info msg="Established new database connection" fingerprint=/var/opt/gitlab/postgresql:5432
+2026-03-16_20:03:26.33172 ts=2026-03-16T20:03:26.331Z caller=postgres_exporter.go:613 level=info msg="Semantic version changed" server=/var/opt/gitlab/postgresql:5432 from=0.0.0 to=16.11.0

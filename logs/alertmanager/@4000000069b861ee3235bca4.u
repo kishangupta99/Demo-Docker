@@ -1,0 +1,4 @@
+2026-03-16_20:02:43.83166 time=2026-03-16T20:02:43.831Z level=INFO source=main.go:191 msg="Starting Alertmanager" version="(version=0.28.1, branch=master, revision=b2099eaa2c9ebc25edb26517cb9c732738e93910)"
+2026-03-16_20:02:43.83180 time=2026-03-16T20:02:43.831Z level=INFO source=main.go:192 msg="Build context" build_context="(go=go1.25.7, platform=linux/arm64, user=GitLab-Omnibus, date=, tags=unknown)"
+2026-03-16_20:02:43.83286 time=2026-03-16T20:02:43.832Z level=WARN source=cluster.go:178 msg="couldn't deduce an advertise address: no private IP found, explicit advertise addr not provided" component=cluster
+2026-03-16_20:02:43.83353 time=2026-03-16T20:02:43.833Z level=ERROR source=main.go:259 msg="unable to initialize gossip mesh" err="create memberlist: Failed to get final advertise address: No private IP address found, and explicit IP not provided"
